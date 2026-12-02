@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-02T07:56:36.427392+00:00",
-  "generated_at_beijing": "2026-12-02T15:56:36.427392+08:00",
+  "generated_at": "2026-12-02T12:24:39.155233+00:00",
+  "generated_at_beijing": "2026-12-02T20:24:39.155233+08:00",
   "formal_snapshot_date": "2026-10-27",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -17,7 +17,7 @@
           "previous_close": 3653.22,
           "change_pct": 0.003980050476018571,
           "date": "2026-12-02",
-          "as_of": "20261202155627",
+          "as_of": "20261202161427",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -28,7 +28,7 @@
           "previous_close": 2469.09,
           "change_pct": 0.006160164271047153,
           "date": "2026-12-02",
-          "as_of": "20261202155548",
+          "as_of": "20261202161448",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -39,7 +39,7 @@
           "previous_close": 1371.68,
           "change_pct": 0.01899860025661959,
           "date": "2026-12-02",
-          "as_of": "20261202155609",
+          "as_of": "20261202161409",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -51,22 +51,22 @@
         {
           "symbol": "hkHSI",
           "name": "恒生指数",
-          "price": 22629.11,
+          "price": 22663.35,
           "previous_close": 22800.89,
-          "change_pct": -0.007533916439226629,
+          "change_pct": -0.006032220672087862,
           "date": "2026-12-02",
-          "as_of": "2026/12/02 15:41:30",
+          "as_of": "2026/12/02 18:31:07",
           "source": "腾讯即时行情",
           "realtime": true
         },
         {
           "symbol": "hkHSTECH",
           "name": "恒生科技",
-          "price": 3532.21,
+          "price": 3540.35,
           "previous_close": 3587.07,
-          "change_pct": -0.015293819189477809,
+          "change_pct": -0.013024557647327795,
           "date": "2026-12-02",
-          "as_of": "2026/12/02 15:41:30",
+          "as_of": "2026/12/02 16:08:32",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -120,7 +120,7 @@
           "previous_close": 5284.58,
           "change_pct": 0.01216369134349371,
           "date": "2026-12-02",
-          "as_of": "2026-12-02T15:32:50+09:00",
+          "as_of": "2026-12-02T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
@@ -131,7 +131,7 @@
           "previous_close": 736.55,
           "change_pct": -0.005905912701106408,
           "date": "2026-12-02",
-          "as_of": "2026-12-02T15:33:00+09:00",
+          "as_of": "2026-12-02T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
