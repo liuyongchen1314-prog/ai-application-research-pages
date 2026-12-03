@@ -1,9 +1,9 @@
 {
   "schema": "v79-evidence-audit-1",
-  "generated_at": "2026-12-03T12:34:10.787053+00:00",
+  "generated_at": "2026-12-03T16:29:59.054364+00:00",
   "companies": 142,
   "coverage": {
-    "official_disclosure": 32,
+    "official_disclosure": 33,
     "eastmoney": 128,
     "tonghuashun": 1,
     "broker_research": 45,
@@ -1518,7 +1518,7 @@
       "code": "603083.SH",
       "name": "剑桥科技",
       "scope": "hardware",
-      "official_disclosure": false,
+      "official_disclosure": true,
       "eastmoney": true,
       "tonghuashun": false,
       "broker_research": false,
