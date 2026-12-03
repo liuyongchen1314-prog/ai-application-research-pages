@@ -4,10 +4,10 @@
   "release": "V7.9.3",
   "latest": "data/latest-v7.json",
   "live_markets": "data/live-markets.json",
-  "live_markets_sha256": "effdcdd02ce535dd2544409cd84187a2ac654c72922b85de9952d27d9f7d556c",
-  "snapshot_sha256": "01f2d4e5dd312636a695065c0d9615224775bb4ff0e9be071040297213c2b486",
-  "snapshot_date": "2026-10-27",
-  "generated_at_cn": "2026-12-03T01:53:44.707448+08:00",
+  "live_markets_sha256": "0503b75451f4f0fcac557a5565ada5c021f5e0bacb86488d80bdc5251e44996a",
+  "snapshot_sha256": "ad7499f9ae8bdabf3fd550546e77fc2f55220d303e7e65ba3a3f3e34edffef02",
+  "snapshot_date": "2026-12-03",
+  "generated_at_cn": "2026-12-03T18:37:01.937305+08:00",
   "coverage": {
     "histories": 142,
     "quotes": 142,
@@ -171,17 +171,17 @@
   "market_freshness": {
     "china": {
       "fresh": true,
-      "date": "2026-10-27",
+      "date": "2026-12-03",
       "coverage": "128/128"
     },
     "hk": {
       "fresh": true,
-      "date": "2026-10-27",
+      "date": "2026-12-03",
       "coverage": "14/14"
     },
     "korea": {
       "fresh": true,
-      "date": "2026-10-27",
+      "date": "2026-12-03",
       "reason": "",
       "count": 4
     },
