@@ -1,0 +1,266 @@
+{
+  "schema": "v75-history-delta-1",
+  "snapshot_date": "2026-12-03",
+  "globals": {
+    "market_context": {
+      "china": {
+        "snapshot_date": "2026-12-03",
+        "hardware": {
+          "count": 83,
+          "median_1d": -0.005035971223021574,
+          "median_5d": 0.21137535340096458,
+          "median_20d": 0.038518518518518396,
+          "breadth": 0.39759036144578314
+        },
+        "application": {
+          "count": 59,
+          "median_1d": 0.00438047559449295,
+          "median_5d": 0.1216012084592144,
+          "median_20d": -0.08910329171396136,
+          "breadth": 0.5932203389830508
+        }
+      },
+      "hk": {
+        "snapshot_date": "2026-12-03"
+      },
+      "korea": {
+        "items": [
+          {
+            "ticker": "^KS11",
+            "name": "韩国KOSPI",
+            "group": "korea",
+            "date": "2026-12-03",
+            "close": 5518.27001953125,
+            "change_pct": 0.031672199418228075,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "^KQ11",
+            "name": "韩国KOSDAQ",
+            "group": "korea",
+            "date": "2026-12-03",
+            "close": 756.1300048828125,
+            "change_pct": 0.0326823166850958,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "000660.KS",
+            "name": "SK海力士",
+            "group": "korea",
+            "date": "2026-12-03",
+            "close": 1337000.0,
+            "change_pct": 0.035631293570875355,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "005930.KS",
+            "name": "三星电子",
+            "group": "korea",
+            "date": "2026-12-03",
+            "close": 201000.0,
+            "change_pct": 0.028132992327365658,
+            "source": "海外公开行情",
+            "session_complete": true
+          }
+        ],
+        "status": "正常"
+      },
+      "us": {
+        "items": [
+          {
+            "ticker": "^IXIC",
+            "name": "纳斯达克",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 24063.380859375,
+            "change_pct": 0.0015512908808190673,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "^SOX",
+            "name": "费城半导体",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 9228.1396484375,
+            "change_pct": 0.032944398436768996,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "SMH",
+            "name": "AI芯片ETF",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 435.760009765625,
+            "change_pct": 0.030384729593160298,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "IGV",
+            "name": "软件ETF",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 101.2300033569336,
+            "change_pct": -0.013833396471867765,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "CIBR",
+            "name": "网络安全ETF",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 109.58999633789062,
+            "change_pct": -0.026212942541656736,
+            "source": "海外公开行情",
+            "session_complete": true
+          },
+          {
+            "ticker": "CLOU",
+            "name": "云计算ETF",
+            "group": "us",
+            "date": "2026-12-09",
+            "close": 26.940000534057617,
+            "change_pct": -0.019650619256697643,
+            "source": "海外公开行情",
+            "session_complete": true
+          }
+        ],
+        "status": "正常"
+      }
+    },
+    "market_freshness": {
+      "china": {
+        "fresh": true,
+        "date": "2026-12-03",
+        "coverage": "128/128"
+      },
+      "hk": {
+        "fresh": true,
+        "date": "2026-12-03",
+        "coverage": "14/14"
+      },
+      "korea": {
+        "fresh": true,
+        "date": "2026-12-03",
+        "reason": "",
+        "count": 4
+      },
+      "us": {
+        "fresh": true,
+        "date": "2026-12-09",
+        "reason": "",
+        "count": 6
+      }
+    },
+    "generated_at_cn": "2026-12-10T18:52:28.619016+08:00",
+    "refresh_summary": {
+      "version": "V7.9.3",
+      "last_success": {
+        "mode": "us",
+        "status": "success",
+        "finished_at_utc": "2026-12-10T10:52:31.028449+00:00",
+        "finished_at_beijing": "2026-12-10T18:52:31.028449+08:00"
+      },
+      "recent_runs": [
+        {
+          "mode": "us",
+          "status": "success",
+          "finished_at_utc": "2026-12-10T10:52:31.028449+00:00",
+          "finished_at_beijing": "2026-12-10T18:52:31.028449+08:00"
+        },
+        {
+          "mode": "final",
+          "status": "success",
+          "finished_at_utc": "2026-12-10T05:01:05.976850+00:00",
+          "finished_at_beijing": "2026-12-10T13:01:05.976850+08:00"
+        },
+        {
+          "mode": "fundamental",
+          "status": "success",
+          "finished_at_utc": "2026-12-10T00:52:50.042725+00:00",
+          "finished_at_beijing": "2026-12-10T08:52:50.042725+08:00"
+        },
+        {
+          "mode": "asia",
+          "status": "failure",
+          "finished_at_utc": "2026-12-09T23:41:52.342562+00:00",
+          "finished_at_beijing": "2026-12-10T07:41:52.342562+08:00"
+        },
+        {
+          "mode": "live",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T22:32:17.852722+00:00",
+          "finished_at_beijing": "2026-12-10T06:32:17.852722+08:00"
+        },
+        {
+          "mode": "live",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T18:52:46.225415+00:00",
+          "finished_at_beijing": "2026-12-10T02:52:46.225415+08:00"
+        },
+        {
+          "mode": "live",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T17:18:05.940090+00:00",
+          "finished_at_beijing": "2026-12-10T01:18:05.940090+08:00"
+        },
+        {
+          "mode": "live",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T13:32:41.283815+00:00",
+          "finished_at_beijing": "2026-12-09T21:32:41.283815+08:00"
+        },
+        {
+          "mode": "us",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T07:13:52.027288+00:00",
+          "finished_at_beijing": "2026-12-09T15:13:52.027288+08:00"
+        },
+        {
+          "mode": "final",
+          "status": "success",
+          "finished_at_utc": "2026-12-09T00:39:28.286345+00:00",
+          "finished_at_beijing": "2026-12-09T08:39:28.286345+08:00"
+        },
+        {
+          "mode": "fundamental",
+          "status": "success",
+          "finished_at_utc": "2026-12-08T21:56:42.946577+00:00",
+          "finished_at_beijing": "2026-12-09T05:56:42.946577+08:00"
+        },
+        {
+          "mode": "asia",
+          "status": "failure",
+          "finished_at_utc": "2026-12-08T20:49:47.252826+00:00",
+          "finished_at_beijing": "2026-12-09T04:49:47.252826+08:00"
+        }
+      ],
+      "expected_daily_runs": 8
+    },
+    "strategy_meta": {
+      "schema": "v79-strategy-1",
+      "version": "V7.9.3",
+      "generated_at": "2026-12-10T10:52:29.140395+00:00",
+      "snapshot_date": "2026-12-03",
+      "action_counts": {
+        "回避/退出": 104,
+        "等待突破": 20,
+        "暂不参与": 1,
+        "试仓": 6,
+        "持有": 1,
+        "减仓": 10
+      },
+      "valuation_source": "valuation_current",
+      "separated_from_valuation": true
+    }
+  },
+  "maps": {},
+  "companies": {},
+  "histories": {}
+}
