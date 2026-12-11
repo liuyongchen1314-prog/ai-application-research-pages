@@ -2,6 +2,12 @@
   "version": "V7.9.3",
   "runs": [
     {
+      "mode": "final",
+      "status": "success",
+      "finished_at_utc": "2026-12-11T07:05:51.516199+00:00",
+      "finished_at_beijing": "2026-12-11T15:05:51.516199+08:00"
+    },
+    {
       "mode": "fundamental",
       "status": "success",
       "finished_at_utc": "2026-12-11T03:23:03.554982+00:00",
@@ -714,18 +720,12 @@
       "status": "success",
       "finished_at_utc": "2026-11-19T09:25:59.004079+00:00",
       "finished_at_beijing": "2026-11-19T17:25:59.004079+08:00"
-    },
-    {
-      "mode": "us",
-      "status": "success",
-      "finished_at_utc": "2026-11-19T03:52:56.851541+00:00",
-      "finished_at_beijing": "2026-11-19T11:52:56.851541+08:00"
     }
   ],
   "last_success": {
-    "mode": "fundamental",
+    "mode": "final",
     "status": "success",
-    "finished_at_utc": "2026-12-11T03:23:03.554982+00:00",
-    "finished_at_beijing": "2026-12-11T11:23:03.554982+08:00"
+    "finished_at_utc": "2026-12-11T07:05:51.516199+00:00",
+    "finished_at_beijing": "2026-12-11T15:05:51.516199+08:00"
   }
 }
