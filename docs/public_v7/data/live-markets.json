@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-15T07:37:12.777605+00:00",
-  "generated_at_beijing": "2026-12-15T15:37:12.777605+08:00",
+  "generated_at": "2026-12-15T11:21:52.563349+00:00",
+  "generated_at_beijing": "2026-12-15T19:21:52.563349+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -17,7 +17,7 @@
           "previous_close": 3632.59,
           "change_pct": -0.001384686958891601,
           "date": "2026-12-15",
-          "as_of": "20261215153627",
+          "as_of": "20261215161427",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -28,7 +28,7 @@
           "previous_close": 2322.64,
           "change_pct": 0.002807150483931986,
           "date": "2026-12-15",
-          "as_of": "20261215153627",
+          "as_of": "20261215161427",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -39,7 +39,7 @@
           "previous_close": 1333.12,
           "change_pct": 0.00801128180508881,
           "date": "2026-12-15",
-          "as_of": "20261215153709",
+          "as_of": "20261215161409",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -51,22 +51,22 @@
         {
           "symbol": "hkHSI",
           "name": "恒生指数",
-          "price": 22147.64,
+          "price": 22126.36,
           "previous_close": 22332.37,
-          "change_pct": -0.008271849337978865,
+          "change_pct": -0.009224726260580463,
           "date": "2026-12-15",
-          "as_of": "2026/12/15 15:22:11",
+          "as_of": "2026/12/15 18:31:47",
           "source": "腾讯即时行情",
           "realtime": true
         },
         {
           "symbol": "hkHSTECH",
           "name": "恒生科技",
-          "price": 3595.37,
+          "price": 3596.52,
           "previous_close": 3632.82,
-          "change_pct": -0.010308795921625702,
+          "change_pct": -0.009992237435380802,
           "date": "2026-12-15",
-          "as_of": "2026/12/15 15:22:10",
+          "as_of": "2026/12/15 16:09:12",
           "source": "腾讯即时行情",
           "realtime": true
         }
