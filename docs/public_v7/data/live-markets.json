@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-16T06:57:29.828586+00:00",
-  "generated_at_beijing": "2026-12-16T14:57:29.828586+08:00",
+  "generated_at": "2026-12-16T12:51:26.922799+00:00",
+  "generated_at_beijing": "2026-12-16T20:51:26.922799+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -13,33 +13,33 @@
         {
           "symbol": "sh000001",
           "name": "上证指数",
-          "price": 3621.12,
+          "price": 3622.14,
           "previous_close": 3627.56,
-          "change_pct": -0.0017752979964493765,
+          "change_pct": -0.0014941172578814,
           "date": "2026-12-16",
-          "as_of": "20261216145703",
+          "as_of": "20261216161427",
           "source": "腾讯即时行情",
           "realtime": true
         },
         {
           "symbol": "sz399006",
           "name": "创业板指",
-          "price": 2359.9,
+          "price": 2359.21,
           "previous_close": 2329.16,
-          "change_pct": 0.013197891085198199,
+          "change_pct": 0.012901646945679968,
           "date": "2026-12-16",
-          "as_of": "20261216145703",
+          "as_of": "20261216161439",
           "source": "腾讯即时行情",
           "realtime": true
         },
         {
           "symbol": "sh000688",
           "name": "科创50",
-          "price": 1342.77,
+          "price": 1343.79,
           "previous_close": 1343.8,
-          "change_pct": -0.000766483107605298,
+          "change_pct": -7.441583569023358e-06,
           "date": "2026-12-16",
-          "as_of": "20261216145703",
+          "as_of": "20261216161409",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -51,22 +51,22 @@
         {
           "symbol": "hkHSI",
           "name": "恒生指数",
-          "price": 21966.75,
+          "price": 21956.81,
           "previous_close": 22126.36,
-          "change_pct": -0.007213567889160277,
+          "change_pct": -0.007662805811710527,
           "date": "2026-12-16",
-          "as_of": "2026/12/16 14:42:26",
+          "as_of": "2026/12/16 18:31:25",
           "source": "腾讯即时行情",
           "realtime": true
         },
         {
           "symbol": "hkHSTECH",
           "name": "恒生科技",
-          "price": 3552.82,
+          "price": 3556.93,
           "previous_close": 3596.52,
-          "change_pct": -0.012150634502240965,
+          "change_pct": -0.011007863156606956,
           "date": "2026-12-16",
-          "as_of": "2026/12/16 14:42:26",
+          "as_of": "2026/12/16 16:08:48",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -120,7 +120,7 @@
           "previous_close": 5010.04,
           "change_pct": 0.005918116422224173,
           "date": "2026-12-16",
-          "as_of": "2026-12-16T15:30:40+09:00",
+          "as_of": "2026-12-16T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
@@ -131,7 +131,7 @@
           "previous_close": 740.52,
           "change_pct": -0.01080321935936912,
           "date": "2026-12-16",
-          "as_of": "2026-12-16T15:33:00+09:00",
+          "as_of": "2026-12-16T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
