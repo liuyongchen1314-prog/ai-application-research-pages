@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-16T14:49:21.628614+00:00",
-  "generated_at_beijing": "2026-12-16T22:49:21.628614+08:00",
+  "generated_at": "2026-12-16T15:55:52.798289+00:00",
+  "generated_at_beijing": "2026-12-16T23:55:52.798289+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -78,33 +78,33 @@
         {
           "symbol": "^IXIC",
           "name": "纳斯达克",
-          "price": 23264.734,
+          "price": 23191.793,
           "previous_close": 23106.428,
-          "change_pct": 0.006851167129770186,
+          "change_pct": 0.0036944265033089785,
           "date": "2026-12-16",
-          "as_of": "2026-12-16T09:49:17-05:00",
+          "as_of": "2026-12-16T10:55:50-05:00",
           "source": "海外即时行情",
           "realtime": true
         },
         {
           "symbol": "^SOX",
           "name": "费城半导体",
-          "price": 9208.304,
+          "price": 9197.799,
           "previous_close": 8840.187,
-          "change_pct": 0.04164131369619217,
+          "change_pct": 0.040452990417510604,
           "date": "2026-12-16",
-          "as_of": "2026-12-16T09:49:16-05:00",
+          "as_of": "2026-12-16T10:55:51-05:00",
           "source": "海外即时行情",
           "realtime": true
         },
         {
           "symbol": "SMH",
           "name": "AI芯片ETF",
-          "price": 426.18,
+          "price": 424.97,
           "previous_close": 409.58,
-          "change_pct": 0.04052932272083609,
+          "change_pct": 0.037575076908052285,
           "date": "2026-12-16",
-          "as_of": "2026-12-16T09:49:19-05:00",
+          "as_of": "2026-12-16T10:55:51-05:00",
           "source": "海外即时行情",
           "realtime": true
         }
