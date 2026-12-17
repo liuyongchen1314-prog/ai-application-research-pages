@@ -1,0 +1,228 @@
+{
+  "schema": "v79-valuation-delta-1",
+  "meta": {
+    "version": "V7.9",
+    "generated_at": "2026-12-17T18:58:36.922282+00:00",
+    "companies": 142,
+    "single_source": true,
+    "public_targets": [
+      "current_research_range",
+      "six_month_value_scenario"
+    ],
+    "internal_audit_targets": [
+      "2026-12-31",
+      "2027-02-28",
+      "12_month"
+    ],
+    "public_six_month_scenarios": 24,
+    "public_twelve_month_targets": 0,
+    "queued_companies": [],
+    "numeric_research_ranges": 142,
+    "formal_closed": 0,
+    "evidence_distribution": {
+      "正式闭环": 0,
+      "部分闭环": 65,
+      "条件成立": 1,
+      "证据较弱": 76
+    },
+    "separation_rule": "估值对象不保存交易行动；操作策略由独立策略对象生成"
+  },
+  "previous_sha256": "cc67f5d759c14d3cf21382422a57d916d2b216d04dd6349c52beaeaa0287c1b8",
+  "current_sha256": "b99b820d5c5a0d4a57b021a07515b7bcce1cdc1363a1a50d9babfce88c4f7f5e",
+  "changed": {
+    "603986.SH": {
+      "scope": "hardware",
+      "code": "603986.SH",
+      "name": "兆易创新",
+      "sector": "HBM / 存储 / 内存接口",
+      "quality": 8.95,
+      "price_as_of": 240.92,
+      "price_date": "2026-12-03",
+      "model_family": "memory_chip_cyclical",
+      "version": "V7.9",
+      "audit_status": "P1候选复算待二次对账",
+      "blocked": false,
+      "current": "272–409",
+      "six": "272–409",
+      "twelve": "272–409",
+      "current_low": 272.41779,
+      "current_high": 408.626685,
+      "six_low": 272.41779,
+      "six_high": 408.626685,
+      "twelve_low": 272.41779,
+      "twelve_high": 408.626685,
+      "buy_zone": "232–272",
+      "buy_low": 231.5551215,
+      "buy_high": 272.41779,
+      "safety_margin": 0.25,
+      "status": "合理偏低",
+      "decision_gate": "通过",
+      "confidence": "C+",
+      "forward_confidence": "C",
+      "calibration_grade": "B",
+      "eps_2026": 19.287368421053,
+      "eps_2027": 23.498421052632,
+      "eps_2028": 12.312080258253555,
+      "growth_2027": 0.23886879925819726,
+      "growth_2028_assumption": 0.16720815948073808,
+      "model_note": "中周期EPS×周期PE（EV/EBITDA、PB待交叉）；价格和量价不参与反推合理价值。",
+      "eps_source": "东方财富公开一致预期，2026-08-07，覆盖19家机构",
+      "eps_2028_method": "以2027E为基数；旧底稿2028增速、2027增速70%衰减和20%上限取保守值",
+      "institution_check": null,
+      "missing_inputs": [],
+      "sector_method": "内存接口与HBM材料用NTM EPS×动态PE；存储芯片/模组用去周期化中周期EPS×周期PE；晶圆制造须PB+EV/EBITDA交叉。",
+      "revision_gate": "数据不足",
+      "realization_gate": "通过",
+      "dynamic_pe_multiplier": null,
+      "dynamic_pe_breakdown": {
+        "growth": 0.0,
+        "quality": 0.0,
+        "revision": 0.0,
+        "total": 0.0,
+        "hard_floor": 0.88,
+        "hard_cap": 1.08,
+        "roe": 6.12,
+        "ocf_to_eps": 1.1612873477292238,
+        "roe_adjustment": -0.02,
+        "cash_adjustment": 0.02
+      },
+      "revision_metrics": {
+        "status": "历史快照不足"
+      },
+      "realization_metrics": {
+        "profit_yoy": 522.79,
+        "expected_eps_growth": 262.5550667555883,
+        "gap_pct_points": 260.23493324441165,
+        "ocf_per_share": 2.543219291527
+      },
+      "pe_base_current": [
+        25,
+        35
+      ],
+      "pe_base_six": [
+        23.5,
+        32.5
+      ],
+      "pe_base_twelve": [
+        22,
+        30
+      ],
+      "eps_anchor_current": 10.153740242913138,
+      "eps_anchor_six": 10.64933260878864,
+      "eps_anchor_twelve": 11.169114267204451,
+      "cycle_normalization": {
+        "trend_cap": 0.1,
+        "normalized_inputs": [
+          8.514473684211,
+          9.589377990430908,
+          10.175272940705415
+        ],
+        "normalized_base_eps": 9.589377990430908,
+        "horizon_offsets_years": [
+          0.6,
+          1.1,
+          1.6
+        ]
+      },
+      "valuation_judgement": "合理偏低",
+      "technical_judgement": "由RSI/均线/回撤独立判断",
+      "trend_judgement": "由SEPA趋势门独立判断",
+      "buy_point_judgement": "由估值、第二阶段趋势和低风险入场点共同决定",
+      "valuation_gate": "通过",
+      "realization_note": "累计收入/利润方向未恶化",
+      "confidence_role": "置信度只影响结论强度与仓位，不再一票否决",
+      "valuation_as_of": "2026-12-03",
+      "year_end_low": 272.41779,
+      "year_end_high": 408.626685,
+      "year_end": "272–409",
+      "year_end_date": "2026-12-31",
+      "next_year_start_low": 272.41779,
+      "next_year_start_high": 408.626685,
+      "next_year_start": "272–409",
+      "next_year_start_date": "2027-02-28",
+      "twelve_date": "2027-12-03",
+      "revaluation_status": "numeric_research_range_retained",
+      "revaluation_reason": "保留数值研究区间，同时明确证据等级；不继承V7.6正式结论",
+      "latest_report_date": "2026-09-30",
+      "model_source": "唯一生产配置 config/valuation_model.json（V7.9全量重建）",
+      "data_inputs": {
+        "report_date": "2026-09-30",
+        "revenue": 20297371376.5,
+        "revenue_yoy": 197.1085696042,
+        "net_profit": 11065687391.96,
+        "net_profit_yoy": 921.55,
+        "gross_margin": 66.2247227842,
+        "ocf_per_share": 14.381368107544,
+        "consensus_2026_eps": 19.287368421053,
+        "consensus_2027_eps": 23.498421052632,
+        "consensus_2028_eps": 12.312080258253555,
+        "analyst_count": 19,
+        "target_min": 454.7,
+        "target_max": 687.0,
+        "deduct_net_profit": null,
+        "deduct_net_profit_yoy": null
+      },
+      "model_kind_frozen": "earnings_multiple",
+      "primary_model": "去周期化中周期EPS×周期PE",
+      "cross_check_model": "PB",
+      "required_inputs": "中周期EPS、ASP、库存、利用率、净资产",
+      "fit_test": "周期峰值EPS不得直接资本化",
+      "mapping_audit": "通过",
+      "model_audit_status": "P1候选复算待二次对账",
+      "price_feedback_policy": "价格、回撤、趋势和量价只触发复核，不反推合理价",
+      "model_fit_test": "周期峰值EPS不得直接资本化",
+      "valuation_basis": "低置信度数值研究区间",
+      "technical_snapshot": {
+        "close": 417.05,
+        "ma20": 439.68850000000003,
+        "ma50": 538.6532,
+        "ma150": 380.21093333333334,
+        "ma200": 337.9099,
+        "r5": 0.10155837295298475,
+        "volume_ratio": 1.0992003307961902,
+        "strict_stage2": false,
+        "setup": false,
+        "improving": true,
+        "clear_stage4": false
+      },
+      "audit_stage": "P1候选复算待二次对账",
+      "evidence_state": "部分闭环",
+      "confidence_display": "中低",
+      "formal_closed": false,
+      "range_origin": "2026-08-11过渡生产区间，仅作V7.9重建起点",
+      "legacy_v76_range_rejected": true,
+      "legacy_public_label": "已审计估值区间",
+      "evidence_sources": [
+        {
+          "source": "V7.6历史估值配置",
+          "role": "只作模型结构与差异对照，不作价格锚",
+          "as_of": "2026-08-07"
+        },
+        {
+          "source": "公开生产过渡数据",
+          "role": "数值研究区间起点，不等于正式审计结论",
+          "as_of": "2026-08-11"
+        },
+        {
+          "source": "公司公告/东方财富/同花顺/券商研报",
+          "role": "V7.9逐家补证目标",
+          "as_of": null
+        }
+      ],
+      "report_date": "2026-03-31",
+      "forecast_date": "2026-08-07",
+      "capture_date": "2026-08-12",
+      "forward_ranges_formal": false,
+      "calculation_route": "low_confidence_numeric_research_range",
+      "forward_public_horizon_months": 6,
+      "forward_scenario_status": "unavailable",
+      "forward_scenario": null,
+      "forward_scenario_date": "2027-06-03",
+      "forward_scenario_note": "前瞻盈利或模型证据未闭环，暂不公开数值",
+      "twelve_public": false,
+      "forward_scenario_calculation": null,
+      "model_kind": "earnings_multiple"
+    }
+  },
+  "deleted": []
+}
