@@ -267,7 +267,8 @@
     "2026-12-16-221633.delta.json",
     "2026-12-17-025343.delta.json",
     "2026-12-17-163121.delta.json",
-    "2026-12-17-185842.delta.json"
+    "2026-12-17-185842.delta.json",
+    "2026-12-18-014946.delta.json"
   ],
   "component_hashes": {
     "globals": {
@@ -278,11 +279,11 @@
       "feed_urls": "1bc5260a1ce2df0e9c4394f9ebad3d649d531afb20ddc86f166aef907b407550",
       "pipeline": "50cd7cbd597348dc18ef61752ca338f02b3d7ab2c7ecc8816884714ac45bf710",
       "valuation_audit": "5b62db2226b709d1f13d0c23c14f374f9855a687fa21f8ec3a90bc596cd564e9",
-      "market_context": "e0c7ce2151aa76e36449bbcd7dd90687d10ffc2386babc2756217d16b919b355",
+      "market_context": "4a0c18a81818586ea014d488aa6791c74c0a698cf24b693d5ef7d5d2889d8a59",
       "announcements": "7c10e92106919e34900642edc5c01283db7f8a9a58e235c18929b12ee5a0da25",
       "announcement_summary": "632a3d1a3d35f53edc52cf8099b8875ae3eff200b5d4c87347a3575a8a996ab7",
       "public_data": "eb1f51dc5448860db38857228d24b845593ef96e94d118121fd4555bb648c1dc",
-      "market_freshness": "5cb43990f177a5b30e301b5abe79436467f18f329e39b6a48a4087c8f0558138",
+      "market_freshness": "437578e06c1de58e884a47cb0bace7b46797b7aa759333c01c154733b452b35e",
       "benchmarks": "4f18a367374f971249be4cfe4af0dbca4755848a333807670438a24b8cb98e42",
       "fund_flow_summary": "b77bc42961876a7c3bc80311dbef4fceea5d7f181570d7b3a34dc18199ebc30d",
       "risk_events": "ac950096d1050bd4f955cea726c0a446537b2d5c2c0230e9580ee8dcebb611df",
@@ -293,15 +294,15 @@
       "valuation_meta": "dc00e4993889e0fa58ffb984ab3965be43887cd86d97f472c282092a9f2417b2",
       "revaluation_queue": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "schema": "e844410e261e46aad568a7136548084a3d5d79cb015f8267dbe52547bcb4519a",
-      "errors": "3163181fa46f9b9ecb2edf97d5791c80b8ce6ea53987c9a019df999ee8ae0ed7",
-      "stale_cache": "045d4d0f6288eea415b0fc15cce68e0cb2b9357e5176baac41bcc0c78adb0684",
-      "generated_at_cn": "f25fef33bfc4130db4e052f52ebd96a6067fef0004d8db835b5589daa9f73a34",
+      "errors": "5faab759df4108afc9c304b9facc3fe7c35d9b276713c07047ad72ce55533589",
+      "stale_cache": "b5d028c3db3f0c35ea3dfe55ef81c1eea7d3e3f699fbd37d6e659c84d0d895ef",
+      "generated_at_cn": "31eef85e63c58558ba7ecc8ab3b3b0a5c1cbf72c991fa0754b160b3b124ccf9a",
       "snapshot_date": "fe638d272c74cc3a79be719565204225fd35bcb5810836e07909c11116a0991c",
-      "refresh_summary": "6c281552e62f2c1394787a4bb219327153a59f6a9c5f6a1c358136dad5b9a571",
+      "refresh_summary": "bc919962e609fd93c503d0f45bfcca6442f1beee69ef4d0fdf72dfd55eafc87a",
       "intraday": "03c975332256b724b8d8537bd7189b3d811b1c2168271da2b8fd2d9a32bd4a94",
       "frontend_release": "d8d9c4d3d4899fe42bf59c42b8fca74f7c21fb6a1b1161c1dbb17b5ea054ec12",
       "strategy_current": "e56ec32a72d43aef38bb1d78654d02e9209bd0ca294416e0126ce915962360ee",
-      "strategy_meta": "98d6a7baec83407c42659bb7450bd2b4cbff6e1e9e21adfa31cc7a4a7a47b740",
+      "strategy_meta": "f9114da4a2338c16433f2c558e198246a5023eb66d11ec5fa09ee352b9e791e8",
       "valuation_evidence_audit": "76199632ffe6e420ea48cf09acefa8e96327654dc65ada6bd656d74400156bea",
       "sector_stats": "6406e8a1d457548e23be8679f7dd1f025c0cf5d0467ebc7594bffb454029fb66",
       "consensus_history": "b3a8c4164f68787dc8a55e4405b55741fc14d0a43b6e0c7810de31adb79f3dfb"
@@ -1731,6 +1732,6 @@
       }
     }
   },
-  "latest_snapshot_sha256": "24da3235f3109101473195db5a667d1a1c8aec3968311e690b8fffb07370c07f",
+  "latest_snapshot_sha256": "eff73b7ef61ec54ec0d365223e12fc9bf4d62b98d9a8561677f1df475eab3e74",
   "policy": "基线不复制两年K线；后续仅记录变化字段和K线追加行。历史回滚以压缩包版本为主，本目录用于跨日审计。"
 }
