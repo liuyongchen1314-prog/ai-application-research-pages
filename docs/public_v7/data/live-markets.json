@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-18T11:12:53.042742+00:00",
-  "generated_at_beijing": "2026-12-18T19:12:53.042742+08:00",
+  "generated_at": "2026-12-18T13:59:51.188227+00:00",
+  "generated_at_beijing": "2026-12-18T21:59:51.188227+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -120,7 +120,7 @@
           "previous_close": 5153.66,
           "change_pct": -0.0006170372123889267,
           "date": "2026-12-18",
-          "as_of": "2026-12-18T15:32:30+09:00",
+          "as_of": "2026-12-18T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
@@ -128,10 +128,10 @@
           "symbol": "^KQ11",
           "name": "韩国KOSDAQ",
           "price": 746.92,
-          "previous_close": 743.46,
-          "change_pct": 0.004653915476286352,
+          "previous_close": 732.52,
+          "change_pct": 0.01965816632992956,
           "date": "2026-12-18",
-          "as_of": "2026-12-18T15:32:20+09:00",
+          "as_of": "2026-12-18T20:05:40+09:00",
           "source": "海外即时行情",
           "realtime": true
         },
