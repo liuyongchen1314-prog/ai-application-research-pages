@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-18T10:00:15.570035+00:00",
-  "generated_at_beijing": "2026-12-18T18:00:15.570035+08:00",
+  "generated_at": "2026-12-18T11:12:53.042742+00:00",
+  "generated_at_beijing": "2026-12-18T19:12:53.042742+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -55,7 +55,7 @@
           "previous_close": 21872.67,
           "change_pct": 0.0061249952566375665,
           "date": "2026-12-18",
-          "as_of": "2026/12/18 17:44:43",
+          "as_of": "2026/12/18 18:31:43",
           "source": "腾讯即时行情",
           "realtime": true
         },
