@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-24T07:49:40.975789+00:00",
-  "generated_at_beijing": "2026-12-24T15:49:40.975789+08:00",
+  "generated_at": "2026-12-24T10:53:52.601918+00:00",
+  "generated_at_beijing": "2026-12-24T18:53:52.601918+08:00",
   "formal_snapshot_date": "2026-12-03",
   "separate_from_valuation": true,
   "market_count": 4,
@@ -17,7 +17,7 @@
           "previous_close": 3578.63,
           "change_pct": 0.0014223320097355163,
           "date": "2026-12-24",
-          "as_of": "20261224154927",
+          "as_of": "20261224161427",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -28,7 +28,7 @@
           "previous_close": 2227.33,
           "change_pct": 0.00480844778277123,
           "date": "2026-12-24",
-          "as_of": "20261224154918",
+          "as_of": "20261224161418",
           "source": "腾讯即时行情",
           "realtime": true
         },
@@ -39,7 +39,7 @@
           "previous_close": 1246.21,
           "change_pct": 0.013520995658837576,
           "date": "2026-12-24",
-          "as_of": "20261224154909",
+          "as_of": "20261224161409",
           "source": "腾讯即时行情",
           "realtime": true
         }
@@ -55,7 +55,7 @@
           "previous_close": 22593.49,
           "change_pct": 0.004599555004560996,
           "date": "2026-12-24",
-          "as_of": "2026/12/24 15:33:49",
+          "as_of": "2026/12/24 18:30:49",
           "source": "腾讯即时行情",
           "realtime": true
         },
