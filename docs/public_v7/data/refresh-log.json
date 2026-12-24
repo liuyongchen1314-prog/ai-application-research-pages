@@ -2,6 +2,12 @@
   "version": "V7.9.3",
   "runs": [
     {
+      "mode": "asia",
+      "status": "failure",
+      "finished_at_utc": "2026-12-24T15:56:48.816730+00:00",
+      "finished_at_beijing": "2026-12-24T23:56:48.816730+08:00"
+    },
+    {
       "mode": "live",
       "status": "success",
       "finished_at_utc": "2026-12-24T14:55:03.847357+00:00",
@@ -714,12 +720,6 @@
       "status": "success",
       "finished_at_utc": "2026-12-03T16:30:05.295642+00:00",
       "finished_at_beijing": "2026-12-04T00:30:05.295642+08:00"
-    },
-    {
-      "mode": "fundamental",
-      "status": "success",
-      "finished_at_utc": "2026-12-03T12:34:13.319843+00:00",
-      "finished_at_beijing": "2026-12-03T20:34:13.319843+08:00"
     }
   ],
   "last_success": {
