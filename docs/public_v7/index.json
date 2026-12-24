@@ -4,10 +4,10 @@
   "release": "V7.9.3",
   "latest": "data/latest-v7.json",
   "live_markets": "data/live-markets.json",
-  "live_markets_sha256": "8664799826af355da558f6f00bf8285cd0bd889341d56b431dfc17bcb1f0e93f",
-  "snapshot_sha256": "278895c6ffce529a59d93970c1fb9f803a67a18fdbab33a25337a85a43e648dd",
+  "live_markets_sha256": "48a29fc1a8011bacdfb9ddbe5f47c4d52aa089dddc6a65a8c64d0936d4a4bba2",
+  "snapshot_sha256": "d514f488b9372352f5a445fd97ab26132e446344356c71e7762c4c3c093a341a",
   "snapshot_date": "2026-12-03",
-  "generated_at_cn": "2026-12-23T10:58:35.083613+08:00",
+  "generated_at_cn": "2026-12-24T10:57:03.849893+08:00",
   "coverage": {
     "histories": 142,
     "quotes": 142,
@@ -187,9 +187,9 @@
     },
     "us": {
       "fresh": true,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "reason": "",
-      "count": 2
+      "count": 4
     }
   },
   "privacy": "仅公开市场与基础信息"
