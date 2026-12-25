@@ -4,8 +4,8 @@
   "release": "V7.9.3",
   "latest": "data/latest-v7.json",
   "live_markets": "data/live-markets.json",
-  "live_markets_sha256": "2ce3423370a76501fcf60744bd3cfdeb3d42e4f80c303009832a2e7149d13f25",
-  "snapshot_sha256": "4138a73089be2f72b383a47672d0bdda878ba7d692e13c6c69f47018426a0c31",
+  "live_markets_sha256": "7055efc3179c39fb584593f538cd1829246e61a8b6931a3a676cbbbdca0ffb14",
+  "snapshot_sha256": "07df07e79a9d81dcedcc1151cbd27dfaad386ea916b1230c83cfe7d1570066c4",
   "snapshot_date": "2026-12-03",
   "generated_at_cn": "2026-12-25T10:48:00.717438+08:00",
   "coverage": {
