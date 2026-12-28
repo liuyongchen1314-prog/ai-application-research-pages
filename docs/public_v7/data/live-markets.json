@@ -1,8 +1,8 @@
 {
   "schema": "v793-live-markets-1",
   "release": "V7.9.3",
-  "generated_at": "2026-12-28T12:22:04.391599+00:00",
-  "generated_at_beijing": "2026-12-28T20:22:04.391599+08:00",
+  "generated_at": "2026-12-28T14:08:39.019769+00:00",
+  "generated_at_beijing": "2026-12-28T22:08:39.019769+08:00",
   "formal_snapshot_date": "2026-12-25",
   "separate_from_valuation": true,
   "market_count": 4,
