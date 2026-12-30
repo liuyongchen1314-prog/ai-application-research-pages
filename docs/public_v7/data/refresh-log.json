@@ -4,6 +4,12 @@
     {
       "mode": "live",
       "status": "success",
+      "finished_at_utc": "2026-12-30T12:45:56.263242+00:00",
+      "finished_at_beijing": "2026-12-30T20:45:56.263242+08:00"
+    },
+    {
+      "mode": "live",
+      "status": "success",
       "finished_at_utc": "2026-12-30T11:13:03.518929+00:00",
       "finished_at_beijing": "2026-12-30T19:13:03.518929+08:00"
     },
@@ -714,18 +720,12 @@
       "status": "success",
       "finished_at_utc": "2026-12-09T22:32:17.852722+00:00",
       "finished_at_beijing": "2026-12-10T06:32:17.852722+08:00"
-    },
-    {
-      "mode": "live",
-      "status": "success",
-      "finished_at_utc": "2026-12-09T18:52:46.225415+00:00",
-      "finished_at_beijing": "2026-12-10T02:52:46.225415+08:00"
     }
   ],
   "last_success": {
     "mode": "live",
     "status": "success",
-    "finished_at_utc": "2026-12-30T11:13:03.518929+00:00",
-    "finished_at_beijing": "2026-12-30T19:13:03.518929+08:00"
+    "finished_at_utc": "2026-12-30T12:45:56.263242+00:00",
+    "finished_at_beijing": "2026-12-30T20:45:56.263242+08:00"
   }
 }
