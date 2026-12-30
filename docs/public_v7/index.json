@@ -4,10 +4,10 @@
   "release": "V7.9.3",
   "latest": "data/latest-v7.json",
   "live_markets": "data/live-markets.json",
-  "live_markets_sha256": "538d81bc231f3458770a44b660d65c23e621b28b7d52221397a6e1487aa5d216",
-  "snapshot_sha256": "464d74af60b9c9504e8a06081ac8e46774141730d96f74097387bffeb2fac034",
+  "live_markets_sha256": "95217bb0bd9f4147cf336b071eebe851a5214213c92f4ffd6eab6da99727ef53",
+  "snapshot_sha256": "689c148c79c68d2c852fb112a014689d6a9fcea987cc5de221ec7f29e0fb0f7b",
   "snapshot_date": "2026-12-25",
-  "generated_at_cn": "2026-12-29T12:27:24.630732+08:00",
+  "generated_at_cn": "2026-12-30T11:04:24.057951+08:00",
   "coverage": {
     "histories": 142,
     "quotes": 142,
@@ -187,7 +187,7 @@
     },
     "us": {
       "fresh": true,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "reason": "",
       "count": 6
     }
