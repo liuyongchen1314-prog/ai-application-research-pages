@@ -1459,16 +1459,16 @@
       "source": "东方财富公开一致预期"
     },
     "600845.SH": {
-      "forecast_date": "2026-10-23",
+      "forecast_date": "2026-12-31",
       "year1": 2025,
       "eps1": 0.456632178394,
       "year2": 2026,
-      "eps2": 0.57,
+      "eps2": 0.525,
       "year3": 2027,
-      "eps3": 0.68,
+      "eps3": 0.62,
       "target_min": 22.14,
       "target_max": 27.0,
-      "analyst_count": 3,
+      "analyst_count": 4,
       "source": "东方财富公开一致预期"
     },
     "603859.SH": {
